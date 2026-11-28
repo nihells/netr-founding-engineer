@@ -1,0 +1,73 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Private environment variables
+.env
+.env.*
+!.env.example
+
+# Sensitive browser captures
+*.har
+part1_zepto/har_captures/
+part1_zepto/recaptures/
+part1_zepto/backup/
+part1_zepto/recaptured_responses/
+part1_zepto/raw_responses/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+.vite/
+
+# SQLite temporary files
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Private credentials
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Development backups
+part2_quickshelf/backup/
+
+# One-time development modification scripts
+part1_zepto/update_parser.py
+part2_quickshelf/fix_ai_references.py
+part2_quickshelf/upgrade_ai_assistant.py
+part2_quickshelf/upgrade_ai_evidence.py
+part2_quickshelf/upgrade_ai_planner.py
+
+# Accidental duplicate files
+docs/original/requirements.txt
+
+# Local security audit utility
+security_audit.py
+
+# Local PDF security verification
+audit_chat_pdf.py
+pdf_image_review_pages.txt

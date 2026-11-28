@@ -1,0 +1,36 @@
+========== PRODUCT ADVERTISING AUDIT ==========
+Files inspected: 152
+Products inspected: 3740
+Null-item widgets skipped: 57
+
+Flywheel ad flags:
+{False: 3740}
+
+Organic bucket flags:
+{False: 3740}
+
+Old advertising positions:
+{0: 3740}
+
+New advertising positions:
+{0: 3740}
+
+Old/new position combinations:
+{(0, 0): 3740}
+
+Product and variant flag mismatches: 0
+
+========== ORGANIC TOTAL COMPARISON ==========
+Matching totals: 152
+Different totals: 0
+Unavailable totals: 0
+
+========== ADS METADATA ==========
+deboosting = None | Count: 152
+fly_wheel = None | Count: 152
+
+========== ADS ORGANIC OVERLAP ==========
+
+Audit completed.
+No API requests made.
+Original data unchanged.

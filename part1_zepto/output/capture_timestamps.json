@@ -1,0 +1,2373 @@
+{
+  "summary": {
+    "raw_response_files": 152,
+    "har_files": 33,
+    "matching_entries": 476,
+    "verified_timestamps": 114,
+    "ambiguous_timestamps": 31,
+    "timestamps_not_found": 7,
+    "failed_har_files": []
+  },
+  "responses": {
+    "koramangala_chips_page_0.json": {
+      "sha256": "b8f8b3055b3db41a29ff61c503198ac1b77ad0aecd3f11779d01ac8e64278b4e",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 3,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/koramangala_chips.har",
+        "har_captures/koramangala_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:00:49.693000+00:00",
+        "2026-11-27T10:01:15.541000+00:00"
+      ]
+    },
+    "koramangala_cold_coffee_page_0.json": {
+      "sha256": "799a342cb43cfcaee4e873a884a8f663fcf469887d000906ed252841a5fee315",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 13,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/koramangala_chips.har",
+        "har_captures/koramangala_cold_coffee.har",
+        "har_captures/koramangala_dark_chocolate.har",
+        "har_captures/koramangala_energy_drink.har",
+        "har_captures/koramangala_ice_cream.har",
+        "har_captures/koramangala_muesli.har",
+        "har_captures/koramangala_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T09:58:00.812000+00:00",
+        "2026-11-27T09:58:28.352000+00:00"
+      ]
+    },
+    "koramangala_dark_chocolate_page_0.json": {
+      "sha256": "99e20c39f90025eaa9b8b4cb858295efbe0513e50c81ce8bd32508f6859cf224",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 9,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/koramangala_chips.har",
+        "har_captures/koramangala_dark_chocolate.har",
+        "har_captures/koramangala_ice_cream.har",
+        "har_captures/koramangala_muesli.har",
+        "har_captures/koramangala_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T09:58:54.996000+00:00",
+        "2026-11-27T09:59:17.424000+00:00"
+      ]
+    },
+    "koramangala_energy_drink_page_0.json": {
+      "sha256": "cef3a7dbce4c909e568b0d8dff675673a93f1ef4c49b5598611ef2a9f0e53056",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 11,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/koramangala_chips.har",
+        "har_captures/koramangala_dark_chocolate.har",
+        "har_captures/koramangala_energy_drink.har",
+        "har_captures/koramangala_ice_cream.har",
+        "har_captures/koramangala_muesli.har",
+        "har_captures/koramangala_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T09:58:28.369000+00:00",
+        "2026-11-27T09:58:54.980000+00:00"
+      ]
+    },
+    "koramangala_greek_yogurt_page_0.json": {
+      "sha256": "e092b8ab4c8274f035d9db5b6ca1a453a12352a7701e9619fa2a30c07c8dbf83",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 15,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/koramangala_chips.har",
+        "har_captures/koramangala_cold_coffee.har",
+        "har_captures/koramangala_dark_chocolate.har",
+        "har_captures/koramangala_energy_drink.har",
+        "har_captures/koramangala_greek_yogurt.har",
+        "har_captures/koramangala_ice_cream.har",
+        "har_captures/koramangala_muesli.har",
+        "har_captures/koramangala_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T09:56:23.135000+00:00",
+        "2026-11-27T09:58:00.791000+00:00"
+      ]
+    },
+    "koramangala_ice_cream_page_0.json": {
+      "sha256": "9c5bb73e8c6beadde5dcc8e757066669549a625edada9ebd1c2d47601829d3b8",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 5,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/koramangala_chips.har",
+        "har_captures/koramangala_ice_cream.har",
+        "har_captures/koramangala_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:00:11.384000+00:00",
+        "2026-11-27T10:00:49.674000+00:00"
+      ]
+    },
+    "koramangala_muesli_page_0.json": {
+      "sha256": "c907b1537c5b41442c69089d91194eadc436a83c309be22e9203b720e0d271ea",
+      "crawled_at": "2026-11-27T09:59:17.443000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 4,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/koramangala_chips.har",
+        "har_captures/koramangala_ice_cream.har",
+        "har_captures/koramangala_muesli.har",
+        "har_captures/koramangala_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T09:59:17.443000+00:00"
+      ]
+    },
+    "koramangala_paneer_page_0.json": {
+      "sha256": "ce3731a1844855628087072108f4ab2bb830c9caae86f9227c9be86862d63929",
+      "crawled_at": "2026-11-27T10:01:15.561000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/koramangala_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:01:15.561000+00:00"
+      ]
+    },
+    "koramangala_peanut_butter_page_0.json": {
+      "sha256": "5d451a48e16b57e9fd203d8f49e57d7d8b67fcba94c4982734451195f3e98e5c",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 17,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/koramangala_chips.har",
+        "har_captures/koramangala_cold_coffee.har",
+        "har_captures/koramangala_dark_chocolate.har",
+        "har_captures/koramangala_energy_drink.har",
+        "har_captures/koramangala_greek_yogurt.har",
+        "har_captures/koramangala_ice_cream.har",
+        "har_captures/koramangala_muesli.har",
+        "har_captures/koramangala_paneer.har",
+        "har_captures/koramangala_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T09:49:30.641000+00:00",
+        "2026-11-27T09:56:23.097000+00:00"
+      ]
+    },
+    "koramangala_peanut_butter_page_1.json": {
+      "sha256": "8602ec90ed8ed364e8cf26232628882eb9012261378786bb77ee8fce294b23e9",
+      "crawled_at": "2026-11-27T09:49:32.031000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 9,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/koramangala_chips.har",
+        "har_captures/koramangala_cold_coffee.har",
+        "har_captures/koramangala_dark_chocolate.har",
+        "har_captures/koramangala_energy_drink.har",
+        "har_captures/koramangala_greek_yogurt.har",
+        "har_captures/koramangala_ice_cream.har",
+        "har_captures/koramangala_muesli.har",
+        "har_captures/koramangala_paneer.har",
+        "har_captures/koramangala_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T09:49:32.031000+00:00"
+      ]
+    },
+    "koramangala_peanut_butter_page_2.json": {
+      "sha256": "b2654326353b3b347e720e783d20238a6bc307709911e8e6f6a55e0e0a823b4e",
+      "crawled_at": "2026-11-27T09:49:32.556000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 9,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/koramangala_chips.har",
+        "har_captures/koramangala_cold_coffee.har",
+        "har_captures/koramangala_dark_chocolate.har",
+        "har_captures/koramangala_energy_drink.har",
+        "har_captures/koramangala_greek_yogurt.har",
+        "har_captures/koramangala_ice_cream.har",
+        "har_captures/koramangala_muesli.har",
+        "har_captures/koramangala_paneer.har",
+        "har_captures/koramangala_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T09:49:32.556000+00:00"
+      ]
+    },
+    "koramangala_peanut_butter_page_3.json": {
+      "sha256": "897284764875bfe7671f40e6c34b58d197513da7c264a6adfde3b55aa0013f27",
+      "crawled_at": "2026-11-27T09:49:33.133000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 9,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/koramangala_chips.har",
+        "har_captures/koramangala_cold_coffee.har",
+        "har_captures/koramangala_dark_chocolate.har",
+        "har_captures/koramangala_energy_drink.har",
+        "har_captures/koramangala_greek_yogurt.har",
+        "har_captures/koramangala_ice_cream.har",
+        "har_captures/koramangala_muesli.har",
+        "har_captures/koramangala_paneer.har",
+        "har_captures/koramangala_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T09:49:33.133000+00:00"
+      ]
+    },
+    "koramangala_peanut_butter_page_4.json": {
+      "sha256": "1fddead5c10985259f49e9bf3d9c9fe70db416ba0b79e27606a16c2b4fd98c05",
+      "crawled_at": "2026-11-27T09:49:33.736000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 9,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/koramangala_chips.har",
+        "har_captures/koramangala_cold_coffee.har",
+        "har_captures/koramangala_dark_chocolate.har",
+        "har_captures/koramangala_energy_drink.har",
+        "har_captures/koramangala_greek_yogurt.har",
+        "har_captures/koramangala_ice_cream.har",
+        "har_captures/koramangala_muesli.har",
+        "har_captures/koramangala_paneer.har",
+        "har_captures/koramangala_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T09:49:33.736000+00:00"
+      ]
+    },
+    "koramangala_peanut_butter_page_5.json": {
+      "sha256": "7f72a776cda65d256f8a472a62b879bd90034431145b8b883b3a5aa977d68846",
+      "crawled_at": "2026-11-27T09:49:40.922000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 9,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/koramangala_chips.har",
+        "har_captures/koramangala_cold_coffee.har",
+        "har_captures/koramangala_dark_chocolate.har",
+        "har_captures/koramangala_energy_drink.har",
+        "har_captures/koramangala_greek_yogurt.har",
+        "har_captures/koramangala_ice_cream.har",
+        "har_captures/koramangala_muesli.har",
+        "har_captures/koramangala_paneer.har",
+        "har_captures/koramangala_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T09:49:40.922000+00:00"
+      ]
+    },
+    "koramangala_peanut_butter_page_6.json": {
+      "sha256": "7df2cb04171b6dd656673eb4d4608bdaa89f7307e216088db939d4a77b1acc66",
+      "crawled_at": "2026-11-27T09:49:41.610000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 9,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/koramangala_chips.har",
+        "har_captures/koramangala_cold_coffee.har",
+        "har_captures/koramangala_dark_chocolate.har",
+        "har_captures/koramangala_energy_drink.har",
+        "har_captures/koramangala_greek_yogurt.har",
+        "har_captures/koramangala_ice_cream.har",
+        "har_captures/koramangala_muesli.har",
+        "har_captures/koramangala_paneer.har",
+        "har_captures/koramangala_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T09:49:41.610000+00:00"
+      ]
+    },
+    "koramangala_protein_bar_page_0.json": {
+      "sha256": "51bc56577cc7c31fdf9ae484a23d0f76293f885da1e3604ca788ddc88e3cd9fa",
+      "crawled_at": null,
+      "status": "not_found",
+      "timestamp_source": "unavailable",
+      "candidate_count": 0,
+      "distinct_timestamp_count": 0,
+      "sources": [],
+      "candidate_timestamps": []
+    },
+    "koramangala_protein_bar_page_1.json": {
+      "sha256": "86f13efa794f2d058eef49b7498cbd15a94c7a6cfb78d8b301880ad1b6693063",
+      "crawled_at": null,
+      "status": "not_found",
+      "timestamp_source": "unavailable",
+      "candidate_count": 0,
+      "distinct_timestamp_count": 0,
+      "sources": [],
+      "candidate_timestamps": []
+    },
+    "koramangala_protein_bar_page_2.json": {
+      "sha256": "73adcb68b266a971c423db8337cf8b449d38cb6e355a8225798006ddc44be905",
+      "crawled_at": null,
+      "status": "not_found",
+      "timestamp_source": "unavailable",
+      "candidate_count": 0,
+      "distinct_timestamp_count": 0,
+      "sources": [],
+      "candidate_timestamps": []
+    },
+    "koramangala_protein_bar_page_3.json": {
+      "sha256": "376f8a773bd375afc27ebdf6f21e64e76fa3bc5db07be93af281fabcc730b935",
+      "crawled_at": null,
+      "status": "not_found",
+      "timestamp_source": "unavailable",
+      "candidate_count": 0,
+      "distinct_timestamp_count": 0,
+      "sources": [],
+      "candidate_timestamps": []
+    },
+    "koramangala_protein_bar_page_4.json": {
+      "sha256": "e7d60f912570f3758e4c89cf4ce432f871d50085558def6fba65cb4969ac9f54",
+      "crawled_at": null,
+      "status": "not_found",
+      "timestamp_source": "unavailable",
+      "candidate_count": 0,
+      "distinct_timestamp_count": 0,
+      "sources": [],
+      "candidate_timestamps": []
+    },
+    "koramangala_protein_bar_page_5.json": {
+      "sha256": "f3be17b6bf10e106600eab2f56accca5efbd536a312f4c7ef1c80d63a66be6fa",
+      "crawled_at": null,
+      "status": "not_found",
+      "timestamp_source": "unavailable",
+      "candidate_count": 0,
+      "distinct_timestamp_count": 0,
+      "sources": [],
+      "candidate_timestamps": []
+    },
+    "koramangala_protein_bar_page_6.json": {
+      "sha256": "385a968465b9be0fee71d767533d9f8aa6d566d4787d7d4fbab1c0a96cd2b682",
+      "crawled_at": null,
+      "status": "not_found",
+      "timestamp_source": "unavailable",
+      "candidate_count": 0,
+      "distinct_timestamp_count": 0,
+      "sources": [],
+      "candidate_timestamps": []
+    },
+    "whitefield_chips_page_0.json": {
+      "sha256": "e4203c80080c49dcca8df9369945989816c01450ed66dccaf1e79e39c902efee",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 3,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:16:30.309000+00:00",
+        "2026-11-27T10:17:29.104000+00:00"
+      ]
+    },
+    "whitefield_chips_page_1.json": {
+      "sha256": "586624494da7d50c96df4fbb0bf94dbae8fd7d8c5711714a13af61ad4777fcea",
+      "crawled_at": "2026-11-27T10:16:40.730000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:16:40.730000+00:00"
+      ]
+    },
+    "whitefield_chips_page_2.json": {
+      "sha256": "5459b2b686c6a6796206cc7888e4ba498476e998e6c02f6399b82a2df0781074",
+      "crawled_at": "2026-11-27T10:16:45.727000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:16:45.727000+00:00"
+      ]
+    },
+    "whitefield_chips_page_3.json": {
+      "sha256": "364df4f7809bdc98e74bd9bf644a7604e5bb5b025aa6ca608d0d041b4e644dd4",
+      "crawled_at": "2026-11-27T10:16:50.277000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:16:50.277000+00:00"
+      ]
+    },
+    "whitefield_chips_page_4.json": {
+      "sha256": "38cf902a1f4ff772ae3aa81e7164bc2809e3dd32f915c6eb59c49bf0aed7cd30",
+      "crawled_at": "2026-11-27T10:16:54.692000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:16:54.692000+00:00"
+      ]
+    },
+    "whitefield_chips_page_5.json": {
+      "sha256": "a8aa6877f2c81e1efe8f231df6ebd3635ba1b261f1fb77f9912b07b030cf8381",
+      "crawled_at": "2026-11-27T10:17:01.607000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:17:01.607000+00:00"
+      ]
+    },
+    "whitefield_chips_page_6.json": {
+      "sha256": "72b43732f00a5519b517a90853c7867ee9e5a6a555657036ac86448c46f709f1",
+      "crawled_at": "2026-11-27T10:17:06.505000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:17:06.505000+00:00"
+      ]
+    },
+    "whitefield_cold_coffee_page_0.json": {
+      "sha256": "b7200ff9660d16f6e1b59f93886deb65b6058c8baeeb1ef7c4d1faf162080ea5",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 13,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_cold_coffee.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_energy_drink.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:10:43.745000+00:00",
+        "2026-11-27T10:11:16.192000+00:00"
+      ]
+    },
+    "whitefield_dark_chocolate_page_0.json": {
+      "sha256": "6416100677c5f11f17eafcab7e4bf6575447687e0e1a9e7cd30a81fc91b44471",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 9,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:13:50.887000+00:00",
+        "2026-11-27T10:14:50.073000+00:00"
+      ]
+    },
+    "whitefield_dark_chocolate_page_1.json": {
+      "sha256": "7db8d8945d511a237dc94d42cb020660fae3243ce07d865182a945a096fd9649",
+      "crawled_at": "2026-11-27T10:13:59.814000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 5,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:13:59.814000+00:00"
+      ]
+    },
+    "whitefield_dark_chocolate_page_2.json": {
+      "sha256": "333b00d854d8f2f1e24ffed3e629131a63e4a99d3ca687e75ac40ca23184333f",
+      "crawled_at": "2026-11-27T10:14:03.206000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 5,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:14:03.206000+00:00"
+      ]
+    },
+    "whitefield_dark_chocolate_page_3.json": {
+      "sha256": "9ce819cfee6f3dbb20a62265376938801c206c21c5f7bc03947ae2fe3295db6b",
+      "crawled_at": "2026-11-27T10:14:07.049000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 5,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:14:07.049000+00:00"
+      ]
+    },
+    "whitefield_dark_chocolate_page_4.json": {
+      "sha256": "e12435f87aed462f990769a4ee081634b159aa3f0e0ac5bbaa125f10dce0c929",
+      "crawled_at": "2026-11-27T10:14:10.033000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 5,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:14:10.033000+00:00"
+      ]
+    },
+    "whitefield_dark_chocolate_page_5.json": {
+      "sha256": "083341456811e7c7dd82e5df3f0789e874d5605e139a51c612020b9014e78581",
+      "crawled_at": "2026-11-27T10:14:13.479000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 5,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:14:13.479000+00:00"
+      ]
+    },
+    "whitefield_dark_chocolate_page_6.json": {
+      "sha256": "c3adff9dada982a8a728eb62cc018ddd3048cf5da6d749db6e3bd3fa37ca059a",
+      "crawled_at": "2026-11-27T10:14:16.633000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 5,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:14:16.633000+00:00"
+      ]
+    },
+    "whitefield_energy_drink_page_0.json": {
+      "sha256": "96e2813c651b8b4d5dd851d7d0e77aa28e953f062e1bd45f7cbdeb7689f4d82b",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 23,
+      "distinct_timestamp_count": 4,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_energy_drink.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:11:16.213000+00:00",
+        "2026-11-27T10:11:45.639000+00:00",
+        "2026-11-27T10:11:45.650000+00:00",
+        "2026-11-27T10:13:50.873000+00:00"
+      ]
+    },
+    "whitefield_energy_drink_page_1.json": {
+      "sha256": "122a670d115deb0be63a211db672c2297203cffacf20ee1154c1ddac79bd11dc",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 12,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_energy_drink.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:11:25.799000+00:00",
+        "2026-11-27T10:11:46.119000+00:00"
+      ]
+    },
+    "whitefield_energy_drink_page_2.json": {
+      "sha256": "3ced889136d344687833a6a8f19464723c73117b4a0fbcd6cebd26c41c332d90",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 12,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_energy_drink.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:11:28.402000+00:00",
+        "2026-11-27T10:11:46.513000+00:00"
+      ]
+    },
+    "whitefield_energy_drink_page_3.json": {
+      "sha256": "07b7c071285dcd9ecba4a5c2c05b89134e84d1824fbcf61e410f167677e26a52",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 12,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_energy_drink.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:11:32.133000+00:00",
+        "2026-11-27T10:11:46.903000+00:00"
+      ]
+    },
+    "whitefield_energy_drink_page_4.json": {
+      "sha256": "c8cd380dc1871f095b8165d8272c629f68500ae9398f5fe209bccafce3d23a1b",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 12,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_energy_drink.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:11:34.990000+00:00",
+        "2026-11-27T10:11:47.259000+00:00"
+      ]
+    },
+    "whitefield_energy_drink_page_5.json": {
+      "sha256": "76b580f327542814d91042e13c01b165c8fb846112f57f27f6f57be803854517",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 12,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_energy_drink.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:11:37.783000+00:00",
+        "2026-11-27T10:11:47.787000+00:00"
+      ]
+    },
+    "whitefield_energy_drink_page_6.json": {
+      "sha256": "6e4c0d51b12c175adccae7763713209f589329b59b9d209df8f1227d4e71c437",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 12,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_dark_chocolate.har",
+        "har_captures/whitefield_energy_drink.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:11:40.461000+00:00",
+        "2026-11-27T10:11:48.415000+00:00"
+      ]
+    },
+    "whitefield_greek_yogurt_page_0.json": {
+      "sha256": "8a96de8ef40bab787c74eae9bc4a40ae1eb28f51db2b3f3e60743f595ea22bc1",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "recaptures/whitefield_greek_yogurt.har",
+        "recaptures/whitefield_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:48:20.392000+00:00",
+        "2026-11-27T12:48:46.855000+00:00"
+      ]
+    },
+    "whitefield_greek_yogurt_page_1.json": {
+      "sha256": "78b45a4930666942b215f30b068e75699277edd729c71caebbbf939e35247c31",
+      "crawled_at": "2026-11-27T12:48:26.575000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_greek_yogurt.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:48:26.575000+00:00"
+      ]
+    },
+    "whitefield_greek_yogurt_page_2.json": {
+      "sha256": "1b8bec9d774b44f703a1f86b53b7290ddec9fbf19986b90988bdbd4473cc355f",
+      "crawled_at": "2026-11-27T12:48:26.950000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_greek_yogurt.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:48:26.950000+00:00"
+      ]
+    },
+    "whitefield_greek_yogurt_page_3.json": {
+      "sha256": "97fcf1d03049dbdaf0cc8e988aacf13873283235c740317e2f4d9ceb8253f077",
+      "crawled_at": "2026-11-27T12:48:27.569000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_greek_yogurt.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:48:27.569000+00:00"
+      ]
+    },
+    "whitefield_greek_yogurt_page_4.json": {
+      "sha256": "e9f853faccba51c54e89eacd6b2a9e976d66fd6e527a3d44b647057151c5be8c",
+      "crawled_at": "2026-11-27T12:48:28.153000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_greek_yogurt.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:48:28.153000+00:00"
+      ]
+    },
+    "whitefield_greek_yogurt_page_5.json": {
+      "sha256": "dcea48b9715c05a8d6d3361b4ca6c4383fac21de5afbba62ce3cfc557d8f1f1c",
+      "crawled_at": "2026-11-27T12:48:29.009000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_greek_yogurt.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:48:29.009000+00:00"
+      ]
+    },
+    "whitefield_greek_yogurt_page_6.json": {
+      "sha256": "8c8d1830a124fa82de70bb0c1a2faeb0bb8ea365e6737dcf87ebfa50758c284c",
+      "crawled_at": "2026-11-27T12:48:29.619000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_greek_yogurt.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:48:29.619000+00:00"
+      ]
+    },
+    "whitefield_ice_cream_page_0.json": {
+      "sha256": "efcd1b714e4af63744d1475dc17f197c27bb98ee41dee2483be98ba0f771a391",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 5,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:15:41.001000+00:00",
+        "2026-11-27T10:16:30.291000+00:00"
+      ]
+    },
+    "whitefield_ice_cream_page_1.json": {
+      "sha256": "29d6886e6dd2ae62e7cb8e632feaa0bf21323842f1f21197a2c52a018f4259f8",
+      "crawled_at": "2026-11-27T10:15:51.078000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 3,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:15:51.078000+00:00"
+      ]
+    },
+    "whitefield_ice_cream_page_2.json": {
+      "sha256": "adce820b1691b13767789b7b278e6dd06a436e2224c1a5499abef9d7f8d871b2",
+      "crawled_at": "2026-11-27T10:15:55.316000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 3,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:15:55.316000+00:00"
+      ]
+    },
+    "whitefield_ice_cream_page_3.json": {
+      "sha256": "0acd69d7cc6a0549ada22699fc96d2edfe241a35c2152426a3915538940e2ac4",
+      "crawled_at": "2026-11-27T10:15:58.891000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 3,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:15:58.891000+00:00"
+      ]
+    },
+    "whitefield_ice_cream_page_4.json": {
+      "sha256": "42e5323d3af3003b6c2b4004f43a88ca8976c442a975905b390e42ddded4bdca",
+      "crawled_at": "2026-11-27T10:16:02.931000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 3,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:16:02.931000+00:00"
+      ]
+    },
+    "whitefield_ice_cream_page_5.json": {
+      "sha256": "bf9ee4a56bdc2572afa07b1a98cc881a1e79c7b8a4cd080699943a4f64be11e4",
+      "crawled_at": "2026-11-27T10:16:05.173000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 3,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:16:05.173000+00:00"
+      ]
+    },
+    "whitefield_ice_cream_page_6.json": {
+      "sha256": "5b05b9808d5e9b7158b3cd755f507373fa23e62ab4b223cd5894d7f9c3dc4284",
+      "crawled_at": "2026-11-27T10:16:09.064000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 3,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:16:09.064000+00:00"
+      ]
+    },
+    "whitefield_muesli_page_0.json": {
+      "sha256": "3a960695eed8f5c7ded7cb612f6089041fab4934c57beb49b38289c8ba69051f",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 7,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:14:50.090000+00:00",
+        "2026-11-27T10:15:40.989000+00:00"
+      ]
+    },
+    "whitefield_muesli_page_1.json": {
+      "sha256": "57211462d69e155fa1b36fe22f02d5c03a8edc44311c0d5d59fe209b36b5beed",
+      "crawled_at": "2026-11-27T10:15:01.385000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 4,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:15:01.385000+00:00"
+      ]
+    },
+    "whitefield_muesli_page_2.json": {
+      "sha256": "115b371adfca40b49e3f83c7a3ae68d316146b27734c926ea080d66a6d239813",
+      "crawled_at": "2026-11-27T10:15:04.428000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 4,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:15:04.428000+00:00"
+      ]
+    },
+    "whitefield_muesli_page_3.json": {
+      "sha256": "b35044472236e1226aeff016659aa09bd1fd9bc3409ea1de9f2c41292ad07cdb",
+      "crawled_at": "2026-11-27T10:15:08.683000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 4,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:15:08.683000+00:00"
+      ]
+    },
+    "whitefield_muesli_page_4.json": {
+      "sha256": "2a4f0340ac0dca830cd7b06bcaa34f036f4491f68fd526268cfdf57d7956d78a",
+      "crawled_at": "2026-11-27T10:15:12.092000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 4,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:15:12.092000+00:00"
+      ]
+    },
+    "whitefield_muesli_page_5.json": {
+      "sha256": "38b8e3a4b362a8aa262742ca953a45882b73812e239ef505fc19b1546832a35a",
+      "crawled_at": "2026-11-27T10:15:15.192000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 4,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:15:15.192000+00:00"
+      ]
+    },
+    "whitefield_muesli_page_6.json": {
+      "sha256": "5fb0a602952c7062f0def9e664cf4a5dc882668e47b9a0f4ba46f0ba2d7fc093",
+      "crawled_at": "2026-11-27T10:15:18.288000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 4,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_chips.har",
+        "har_captures/whitefield_ice_cream.har",
+        "har_captures/whitefield_muesli.har",
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:15:18.288000+00:00"
+      ]
+    },
+    "whitefield_paneer_page_0.json": {
+      "sha256": "25606ad1c0bdab0a3f8ea3ab1a697107bc9aa891fb3abaa12e2cfeba72624e7c",
+      "crawled_at": "2026-11-27T10:17:29.117000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:17:29.117000+00:00"
+      ]
+    },
+    "whitefield_paneer_page_1.json": {
+      "sha256": "0f13395f90085909460bae7e6e783796e587a33db6afe51e71f0bd758f033028",
+      "crawled_at": "2026-11-27T10:17:32.517000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:17:32.517000+00:00"
+      ]
+    },
+    "whitefield_paneer_page_2.json": {
+      "sha256": "d4a4a7bb836e837083cd0d08d58c7cdb8903bd11071d89a51f296dd1edda7a4b",
+      "crawled_at": "2026-11-27T10:17:36.078000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:17:36.078000+00:00"
+      ]
+    },
+    "whitefield_paneer_page_3.json": {
+      "sha256": "451309da908dbb2015b314246d9bcada94c292caede73d19b0915cfc5de2e936",
+      "crawled_at": "2026-11-27T10:17:38.452000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:17:38.452000+00:00"
+      ]
+    },
+    "whitefield_paneer_page_4.json": {
+      "sha256": "71c996b2c000a9a724972e53140d59811ff5153d8e68597e83fe86c162b5dab0",
+      "crawled_at": "2026-11-27T10:17:44.044000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/whitefield_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T10:17:44.044000+00:00"
+      ]
+    },
+    "whitefield_peanut_butter_page_0.json": {
+      "sha256": "9568f766e749070ba699e0e328c6d1921a44fc5da9d0b8d30971fe1465e10b7b",
+      "crawled_at": "2026-11-27T12:48:46.872000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:48:46.872000+00:00"
+      ]
+    },
+    "whitefield_peanut_butter_page_1.json": {
+      "sha256": "049d8e3f04c01bb5bf348a94cbe36635188aa3d710c0022190784210279beced",
+      "crawled_at": "2026-11-27T12:48:52.053000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:48:52.053000+00:00"
+      ]
+    },
+    "whitefield_peanut_butter_page_2.json": {
+      "sha256": "046bec12b0e3f61bf5444b9a99b119e47b554e8b36422a3eb6aeaa0a7a0e57c0",
+      "crawled_at": "2026-11-27T12:48:52.535000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:48:52.535000+00:00"
+      ]
+    },
+    "whitefield_peanut_butter_page_3.json": {
+      "sha256": "f9110a5d811f8c162f1e22930397c87fc42d01a5966cf09f50f7eb8c07ddbf4e",
+      "crawled_at": "2026-11-27T12:48:53.026000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:48:53.026000+00:00"
+      ]
+    },
+    "whitefield_peanut_butter_page_4.json": {
+      "sha256": "62ff59d121686ec5c060d8a85a5a1e0a3dc35fae04ecee932ae03f71666b44e1",
+      "crawled_at": "2026-11-27T12:48:54.310000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:48:54.310000+00:00"
+      ]
+    },
+    "whitefield_peanut_butter_page_5.json": {
+      "sha256": "8675516d0caf09d5dab0afd7de4a6e07c8f76b8ce823fcf7f8f15890b28e68d5",
+      "crawled_at": "2026-11-27T12:48:54.971000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:48:54.971000+00:00"
+      ]
+    },
+    "whitefield_peanut_butter_page_6.json": {
+      "sha256": "31ba90f04cbf3727cca74338564f657c8771ce225b5f20050e89ee72d70a46d0",
+      "crawled_at": "2026-11-27T12:48:55.777000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:48:55.777000+00:00"
+      ]
+    },
+    "whitefield_protein_bar_page_0.json": {
+      "sha256": "1fe694b42b5b1fafa50df1b788b56ef958ced799ce2fb252a68c293e9337fe08",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "recaptures/whitefield_greek_yogurt.har",
+        "recaptures/whitefield_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:47:45.578000+00:00",
+        "2026-11-27T12:48:20.369000+00:00"
+      ]
+    },
+    "whitefield_protein_bar_page_1.json": {
+      "sha256": "d3504dbf14fb6256a72e6dd73a2f67884a721509d838415d59840593c05e4552",
+      "crawled_at": "2026-11-27T12:47:46.575000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:47:46.575000+00:00"
+      ]
+    },
+    "whitefield_protein_bar_page_2.json": {
+      "sha256": "fff49f8c0604c7f60e92988958eb8fce12bca514e467e3666b74d27ef5582924",
+      "crawled_at": "2026-11-27T12:47:47.142000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:47:47.142000+00:00"
+      ]
+    },
+    "whitefield_protein_bar_page_3.json": {
+      "sha256": "1a0c716337ee988e267959cec3e705d0ca96eaaafeaeedae76b873570a1d7b06",
+      "crawled_at": "2026-11-27T12:47:47.814000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:47:47.814000+00:00"
+      ]
+    },
+    "whitefield_protein_bar_page_4.json": {
+      "sha256": "78ba8e36007f37294f69b681b325bf41f7e5f3c8dfd966a57d906e9c90a7361f",
+      "crawled_at": "2026-11-27T12:47:54.718000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:47:54.718000+00:00"
+      ]
+    },
+    "whitefield_protein_bar_page_5.json": {
+      "sha256": "1f5d9b96cc8f5d11064ceefcc53240e307a38022e8d4da6aca35600b0fe5742d",
+      "crawled_at": "2026-11-27T12:47:55.240000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:47:55.240000+00:00"
+      ]
+    },
+    "whitefield_protein_bar_page_6.json": {
+      "sha256": "368225172a0365f87472e4d988b2193b1efe4a48a063a79f1edeb138fb9d6d1c",
+      "crawled_at": "2026-11-27T12:47:55.669000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/whitefield_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:47:55.669000+00:00"
+      ]
+    },
+    "yelahanka_chips_page_0.json": {
+      "sha256": "998b7ad7865c90c3cfd43aa2a3681c4e9d2c8430f683a3d17d66eff4382d1d73",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/yelahanka_chips.har",
+        "har_captures/yelahanka_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:39:35.042000+00:00",
+        "2026-11-27T12:40:10.490000+00:00"
+      ]
+    },
+    "yelahanka_chips_page_1.json": {
+      "sha256": "89e0989e505321268e35f0ee2f08c7e0762d0173778d336fd772e705d810bd41",
+      "crawled_at": "2026-11-27T12:39:40.926000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_chips.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:39:40.926000+00:00"
+      ]
+    },
+    "yelahanka_chips_page_2.json": {
+      "sha256": "da9d103f673abbbe01106410a6fc561dc0cb8146b4ac1e71f6c591410176d7fa",
+      "crawled_at": "2026-11-27T12:39:41.627000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_chips.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:39:41.627000+00:00"
+      ]
+    },
+    "yelahanka_chips_page_3.json": {
+      "sha256": "42c20469059fbad6ef5ef37261d79f9ba38e3514097511685de1e88c1f90a63d",
+      "crawled_at": "2026-11-27T12:39:43.041000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_chips.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:39:43.041000+00:00"
+      ]
+    },
+    "yelahanka_chips_page_4.json": {
+      "sha256": "53328be04df820453ff415f03ee0e83e19c507542c2b7ee212fa2f5e09ea7feb",
+      "crawled_at": "2026-11-27T12:39:43.615000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_chips.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:39:43.615000+00:00"
+      ]
+    },
+    "yelahanka_chips_page_5.json": {
+      "sha256": "77e3207b2e2ca3d37ba2bfbe041bcd8c4f936111f0d487c705f9006f590aa6e2",
+      "crawled_at": "2026-11-27T12:39:44.175000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_chips.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:39:44.175000+00:00"
+      ]
+    },
+    "yelahanka_chips_page_6.json": {
+      "sha256": "d0464a7b43595906d39c4daa7e35d4be562ee358eb22ae6235d65054e45ab093",
+      "crawled_at": "2026-11-27T12:39:44.772000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_chips.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:39:44.772000+00:00"
+      ]
+    },
+    "yelahanka_cold_coffee_page_0.json": {
+      "sha256": "f399c74b590d750dc77814590d527ca73ec920845ecee5485b011e1d032889c3",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 3,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/yelahanka_cold_coffee.har",
+        "har_captures/yelahanka_energy_drink.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:36:40.605000+00:00",
+        "2026-11-27T12:37:11.646000+00:00"
+      ]
+    },
+    "yelahanka_cold_coffee_page_1.json": {
+      "sha256": "f866b8ecd25fa22c6fe4d32bed068cd5628ba28119c6e48691a9bd05af4ba33d",
+      "crawled_at": "2026-11-27T12:36:41.644000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_cold_coffee.har",
+        "har_captures/yelahanka_energy_drink.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:36:41.644000+00:00"
+      ]
+    },
+    "yelahanka_cold_coffee_page_2.json": {
+      "sha256": "da750887ceb0105a9f63ebb5170c4fd1f3e04e566aa8352170c028bccb262499",
+      "crawled_at": "2026-11-27T12:36:42.030000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_cold_coffee.har",
+        "har_captures/yelahanka_energy_drink.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:36:42.030000+00:00"
+      ]
+    },
+    "yelahanka_cold_coffee_page_3.json": {
+      "sha256": "12be5d17e648ef2dcc8207bb6643a2ce570864e369fa284a91803feb6eea39db",
+      "crawled_at": "2026-11-27T12:36:42.396000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_cold_coffee.har",
+        "har_captures/yelahanka_energy_drink.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:36:42.396000+00:00"
+      ]
+    },
+    "yelahanka_cold_coffee_page_4.json": {
+      "sha256": "86ff5e609cf32639b7543eeb2654f7fee431f970ecd0f116eaaa97ecbc27e03f",
+      "crawled_at": "2026-11-27T12:36:42.848000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_cold_coffee.har",
+        "har_captures/yelahanka_energy_drink.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:36:42.848000+00:00"
+      ]
+    },
+    "yelahanka_cold_coffee_page_5.json": {
+      "sha256": "cffcb6c14229cedeb5c30b501d553d3f4e95f5dfd8517f4f0c44b6205baec917",
+      "crawled_at": "2026-11-27T12:36:43.266000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_cold_coffee.har",
+        "har_captures/yelahanka_energy_drink.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:36:43.266000+00:00"
+      ]
+    },
+    "yelahanka_cold_coffee_page_6.json": {
+      "sha256": "caa1afd1ba35887a24f7aa3c0a3872d71afc8ba152da90f7656bfd456b37a0f1",
+      "crawled_at": "2026-11-27T12:36:43.762000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_cold_coffee.har",
+        "har_captures/yelahanka_energy_drink.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:36:43.762000+00:00"
+      ]
+    },
+    "yelahanka_dark_chocolate_page_0.json": {
+      "sha256": "61a7f9e4ab8563817b25a18994ee64bc7a9f9e6c457f46e4af9cb1eb93591601",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/yelahanka_dark_chocolate.har",
+        "har_captures/yelahanka_muesli.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:37:41.985000+00:00",
+        "2026-11-27T12:38:17.735000+00:00"
+      ]
+    },
+    "yelahanka_dark_chocolate_page_1.json": {
+      "sha256": "79247b0e7846cc782ee3d2ea853d608f23ce3b22a558d0145806d16577cd2138",
+      "crawled_at": "2026-11-27T12:37:43.126000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_dark_chocolate.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:37:43.126000+00:00"
+      ]
+    },
+    "yelahanka_dark_chocolate_page_2.json": {
+      "sha256": "988d3e93ec65dea0897a477ff7c855d1777186e26c669104731e6ec9f7d74cd3",
+      "crawled_at": "2026-11-27T12:37:43.568000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_dark_chocolate.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:37:43.568000+00:00"
+      ]
+    },
+    "yelahanka_dark_chocolate_page_3.json": {
+      "sha256": "96600b4e78c2c563d98bedf913255ac4b5b0a8c2c6530bfede1a84acd54b46d5",
+      "crawled_at": "2026-11-27T12:37:43.993000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_dark_chocolate.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:37:43.993000+00:00"
+      ]
+    },
+    "yelahanka_dark_chocolate_page_4.json": {
+      "sha256": "ac1a34a000c2ff61f5d3e2ab97e676da604ac61a6d1e1dff95026f2dbfe99e81",
+      "crawled_at": "2026-11-27T12:37:44.565000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_dark_chocolate.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:37:44.565000+00:00"
+      ]
+    },
+    "yelahanka_dark_chocolate_page_5.json": {
+      "sha256": "eabc9dd4edbcec37868b267a6656dc7365d344a8dcbadccd26a72ec5ae81c94d",
+      "crawled_at": "2026-11-27T12:37:44.969000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_dark_chocolate.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:37:44.969000+00:00"
+      ]
+    },
+    "yelahanka_dark_chocolate_page_6.json": {
+      "sha256": "75b42697ddb1a316b00cb8bb7b591446afce60bdc8e184ab4833248fd003cc5e",
+      "crawled_at": "2026-11-27T12:37:45.431000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_dark_chocolate.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:37:45.431000+00:00"
+      ]
+    },
+    "yelahanka_energy_drink_page_0.json": {
+      "sha256": "bf68a09e6f0dfd8e3ee75429f40008ab7c62f25d0971f353805fb50e25c13774",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/yelahanka_dark_chocolate.har",
+        "har_captures/yelahanka_energy_drink.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:37:11.673000+00:00",
+        "2026-11-27T12:37:41.967000+00:00"
+      ]
+    },
+    "yelahanka_energy_drink_page_1.json": {
+      "sha256": "83610e3e61031edb67763fca7fafcc53a0af2064a8fd832a14a41d5256ca3da6",
+      "crawled_at": "2026-11-27T12:37:13.406000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_energy_drink.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:37:13.406000+00:00"
+      ]
+    },
+    "yelahanka_energy_drink_page_2.json": {
+      "sha256": "6d2f6eaee1d6faec1e13dc2531b32907a5edd85651fe92d66c37de76d6568668",
+      "crawled_at": "2026-11-27T12:37:13.960000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_energy_drink.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:37:13.960000+00:00"
+      ]
+    },
+    "yelahanka_energy_drink_page_3.json": {
+      "sha256": "c79cf5881a48284164e67fe3d02e1052f537070718a9755dfb546419ef8cdb31",
+      "crawled_at": "2026-11-27T12:37:14.631000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_energy_drink.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:37:14.631000+00:00"
+      ]
+    },
+    "yelahanka_energy_drink_page_4.json": {
+      "sha256": "90fad2b8673d1e55c1e24f1fcff42c10ae34d9482c6cb6777f0cd91b6bf96a0c",
+      "crawled_at": "2026-11-27T12:37:15.324000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_energy_drink.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:37:15.324000+00:00"
+      ]
+    },
+    "yelahanka_energy_drink_page_5.json": {
+      "sha256": "84fafae11ebddf2a3a291be436aee70b14fde32cd68ce1443470d0876325a838",
+      "crawled_at": "2026-11-27T12:37:16.075000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_energy_drink.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:37:16.075000+00:00"
+      ]
+    },
+    "yelahanka_energy_drink_page_6.json": {
+      "sha256": "c0717bfbc365347910f38e35aae2b2d1e89d9b55c66ca7a90930f80db6cd5045",
+      "crawled_at": "2026-11-27T12:37:16.730000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_energy_drink.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:37:16.730000+00:00"
+      ]
+    },
+    "yelahanka_greek_yogurt_page_0.json": {
+      "sha256": "8d2dcee5300e8dca57ef4b82caf8ccdd3980c3c4cf46a1c7e49a9936f4ae9c80",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 3,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/yelahanka_cold_coffee.har",
+        "har_captures/yelahanka_energy_drink.har",
+        "har_captures/yelahanka_greek_yogurt.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:35:38.389000+00:00",
+        "2026-11-27T12:36:40.588000+00:00"
+      ]
+    },
+    "yelahanka_greek_yogurt_page_1.json": {
+      "sha256": "a39a4c28e687358ecc50665abe1415cd9bc2bda9d642d8abf552eb2dc87b9fbb",
+      "crawled_at": "2026-11-27T12:35:42.409000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:35:42.409000+00:00"
+      ]
+    },
+    "yelahanka_greek_yogurt_page_2.json": {
+      "sha256": "46c984b31685cece82691630751ad00d323e469d58ba9fb9b00bb2afed278247",
+      "crawled_at": "2026-11-27T12:35:44.977000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:35:44.977000+00:00"
+      ]
+    },
+    "yelahanka_greek_yogurt_page_3.json": {
+      "sha256": "cb18d59bcf6326474c856ed3d2afab078fe26fcef723c153bef98a49aaec0f94",
+      "crawled_at": "2026-11-27T12:35:47.582000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:35:47.582000+00:00"
+      ]
+    },
+    "yelahanka_greek_yogurt_page_4.json": {
+      "sha256": "3540ad91854eb0c4b33c7c4a30bba7833d4483f45565eb087bfde20dcd0c8cbf",
+      "crawled_at": "2026-11-27T12:35:49.395000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:35:49.395000+00:00"
+      ]
+    },
+    "yelahanka_greek_yogurt_page_5.json": {
+      "sha256": "0a41efa80d45d2a2e81b900cb93455595dbda96aa35cfb0bd295a1ebc783b2ec",
+      "crawled_at": "2026-11-27T12:35:51.856000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:35:51.856000+00:00"
+      ]
+    },
+    "yelahanka_greek_yogurt_page_6.json": {
+      "sha256": "1b772604e4a534848185e4450c95146e172835b8f9e431ccf88d8ff5e96860be",
+      "crawled_at": "2026-11-27T12:35:55.668000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:35:55.668000+00:00"
+      ]
+    },
+    "yelahanka_ice_cream_page_0.json": {
+      "sha256": "c5beed0ff64468393e8243388a8e4618810deb3f965100e20464024c8283baec",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/yelahanka_chips.har",
+        "har_captures/yelahanka_ice_cream.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:38:49.521000+00:00",
+        "2026-11-27T12:39:35.023000+00:00"
+      ]
+    },
+    "yelahanka_ice_cream_page_1.json": {
+      "sha256": "3f09ac40c50e9800d7013c6bcc9c6097197c85e6e3a7a138055df0cf0af86cf1",
+      "crawled_at": "2026-11-27T12:38:51.628000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_ice_cream.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:38:51.628000+00:00"
+      ]
+    },
+    "yelahanka_ice_cream_page_2.json": {
+      "sha256": "e830e563e47a9f7cd65df4b70799388035e288d8312e6cc620f8d628f6dd43b6",
+      "crawled_at": "2026-11-27T12:38:52.108000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_ice_cream.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:38:52.108000+00:00"
+      ]
+    },
+    "yelahanka_ice_cream_page_3.json": {
+      "sha256": "ba789becfe98bfa858de517f62ac13bc956c40c2f6bf65e0a2805ec58d5c0a0b",
+      "crawled_at": "2026-11-27T12:38:52.674000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_ice_cream.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:38:52.674000+00:00"
+      ]
+    },
+    "yelahanka_ice_cream_page_4.json": {
+      "sha256": "70a9dfde1486d84ac84144d179eb4a698c39da9dadba4315d2d2d5bb8957bf99",
+      "crawled_at": "2026-11-27T12:38:53.031000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_ice_cream.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:38:53.031000+00:00"
+      ]
+    },
+    "yelahanka_ice_cream_page_5.json": {
+      "sha256": "ea4666e6d6d52c364d7856f1b8309de7710189ea9800bf2a40e800f3b652ddd7",
+      "crawled_at": "2026-11-27T12:38:53.652000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_ice_cream.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:38:53.652000+00:00"
+      ]
+    },
+    "yelahanka_ice_cream_page_6.json": {
+      "sha256": "57391ca8f7672085c084f27653aa3cb33ee4778dd5dffdf6daa09c0d531db861",
+      "crawled_at": "2026-11-27T12:38:54.278000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_ice_cream.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:38:54.278000+00:00"
+      ]
+    },
+    "yelahanka_muesli_page_0.json": {
+      "sha256": "a8488de5c70e0104b283ba921767843c8b29348a2151356386e579636e4290fa",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/yelahanka_ice_cream.har",
+        "har_captures/yelahanka_muesli.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:38:17.754000+00:00",
+        "2026-11-27T12:38:49.501000+00:00"
+      ]
+    },
+    "yelahanka_muesli_page_1.json": {
+      "sha256": "cf271b540b55f6d120ba8c62f5e1f1ca6f34a6ac58a52afe639b2463c963f66a",
+      "crawled_at": "2026-11-27T12:38:19.278000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_muesli.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:38:19.278000+00:00"
+      ]
+    },
+    "yelahanka_muesli_page_2.json": {
+      "sha256": "046be88e618b2f42e562b4294d99ab7c2b66eb7add5683755169a8212f526916",
+      "crawled_at": "2026-11-27T12:38:19.825000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_muesli.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:38:19.825000+00:00"
+      ]
+    },
+    "yelahanka_muesli_page_3.json": {
+      "sha256": "65641bd11aef4f660674fa67f6508048110ec8dfdab7c9d0367012640d1c300c",
+      "crawled_at": "2026-11-27T12:38:20.351000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_muesli.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:38:20.351000+00:00"
+      ]
+    },
+    "yelahanka_muesli_page_4.json": {
+      "sha256": "49538b0f5c3e8b412510e58b81d447618955207a584a0c7f3b052a5758a3263e",
+      "crawled_at": "2026-11-27T12:38:25.230000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_muesli.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:38:25.230000+00:00"
+      ]
+    },
+    "yelahanka_muesli_page_5.json": {
+      "sha256": "8f7ce46ff8c9d4c4266a4375cfdbc51ae11c3f20648896e78d4df6e510476199",
+      "crawled_at": "2026-11-27T12:38:25.770000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_muesli.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:38:25.770000+00:00"
+      ]
+    },
+    "yelahanka_muesli_page_6.json": {
+      "sha256": "79d968f1ddc0bce59fa181f9d88f46458d0b5059d4095697170085da9bdeef2c",
+      "crawled_at": "2026-11-27T12:38:26.195000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_muesli.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:38:26.195000+00:00"
+      ]
+    },
+    "yelahanka_paneer_page_0.json": {
+      "sha256": "0e9d900ebcd351563db6849df6bcfc9b82775c4bbd89ded23e06c0ac39b2e242",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 5,
+      "distinct_timestamp_count": 3,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har",
+        "har_captures/yelahanka_paneer.har",
+        "har_captures/yelahanka_peanut_butter.har",
+        "har_captures/yelahanka_protein_bar.har",
+        "recaptures/yelahanka_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:32:00.498000+00:00",
+        "2026-11-27T12:40:10.509000+00:00",
+        "2026-11-27T12:46:05.324000+00:00"
+      ]
+    },
+    "yelahanka_paneer_page_1.json": {
+      "sha256": "2be2125cdcdacf4630bd32b4088dbfe9fe9ab1bc427e3e857a67a3c48cab492d",
+      "crawled_at": "2026-11-27T12:40:12.881000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:40:12.881000+00:00"
+      ]
+    },
+    "yelahanka_paneer_page_2.json": {
+      "sha256": "7bf772624b27febfa93abba3c862181f1adb62063788bdce4be8c5b45ae6e1dd",
+      "crawled_at": "2026-11-27T12:40:13.346000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:40:13.346000+00:00"
+      ]
+    },
+    "yelahanka_paneer_page_3.json": {
+      "sha256": "61ac65d35d004d8a52ec3997b68686524d873081a8aac816456f69fc91370f9b",
+      "crawled_at": "2026-11-27T12:40:14.121000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:40:14.121000+00:00"
+      ]
+    },
+    "yelahanka_paneer_page_4.json": {
+      "sha256": "2880ba584bd3575280397716718d83b287bb969aa6b43532d93eca89225b15bc",
+      "crawled_at": "2026-11-27T12:40:15.054000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_paneer.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:40:15.054000+00:00"
+      ]
+    },
+    "yelahanka_peanut_butter_page_0.json": {
+      "sha256": "ba0cd8f9aa9310e9bf507de83610156f21a59a7897df148c0a27e0fd3b443594",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 3,
+      "distinct_timestamp_count": 2,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har",
+        "har_captures/yelahanka_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:34:29.244000+00:00",
+        "2026-11-27T12:35:38.368000+00:00"
+      ]
+    },
+    "yelahanka_peanut_butter_page_1.json": {
+      "sha256": "fcd656f4ad38ec22a02834bee345331cef4e28f48ad5f9b6a8ce00f18bc3c124",
+      "crawled_at": "2026-11-27T12:34:33.727000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har",
+        "har_captures/yelahanka_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:34:33.727000+00:00"
+      ]
+    },
+    "yelahanka_peanut_butter_page_2.json": {
+      "sha256": "8c623e6d4360996c335a8b2f9c53cafd198e20215b74024827eb3a2931d1b16b",
+      "crawled_at": "2026-11-27T12:34:36.326000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har",
+        "har_captures/yelahanka_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:34:36.326000+00:00"
+      ]
+    },
+    "yelahanka_peanut_butter_page_3.json": {
+      "sha256": "df62182dcba9da6be0cefa4e6aa24a5e261fd792e5f62e869a826f978f7b6289",
+      "crawled_at": "2026-11-27T12:34:39.148000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har",
+        "har_captures/yelahanka_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:34:39.148000+00:00"
+      ]
+    },
+    "yelahanka_peanut_butter_page_4.json": {
+      "sha256": "9d9e524c4561c5b74c1c3141329ad1cd4c8dd0d9befac125d4ef17dd79aa2a51",
+      "crawled_at": "2026-11-27T12:34:41.354000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har",
+        "har_captures/yelahanka_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:34:41.354000+00:00"
+      ]
+    },
+    "yelahanka_peanut_butter_page_5.json": {
+      "sha256": "a979704f8a3477ce06bed57d261e8dfc2838d093fb93caa11f85af251fba4c89",
+      "crawled_at": "2026-11-27T12:34:45.075000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har",
+        "har_captures/yelahanka_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:34:45.075000+00:00"
+      ]
+    },
+    "yelahanka_peanut_butter_page_6.json": {
+      "sha256": "e17d952f58bc791add911c1b648d24714827d1058695a1090c8064795da5f444",
+      "crawled_at": "2026-11-27T12:34:48.969000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 2,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har",
+        "har_captures/yelahanka_peanut_butter.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:34:48.969000+00:00"
+      ]
+    },
+    "yelahanka_protein_bar_page_0.json": {
+      "sha256": "ae6c8951b91e223986a7390e092dcb7f0c81fccb757da450a04c7839ddfdfc06",
+      "crawled_at": null,
+      "status": "ambiguous",
+      "timestamp_source": "unavailable",
+      "candidate_count": 6,
+      "distinct_timestamp_count": 3,
+      "sources": [
+        "har_captures/yelahanka_greek_yogurt.har",
+        "har_captures/yelahanka_peanut_butter.har",
+        "har_captures/yelahanka_protein_bar.har",
+        "recaptures/yelahanka_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:32:00.516000+00:00",
+        "2026-11-27T12:34:29.228000+00:00",
+        "2026-11-27T12:46:05.354000+00:00"
+      ]
+    },
+    "yelahanka_protein_bar_page_1.json": {
+      "sha256": "d74dc14fea4733bea632da03ad903666bdacdf08dfe32b27e8df3d9679d2978f",
+      "crawled_at": "2026-11-27T12:46:06.855000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/yelahanka_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:46:06.855000+00:00"
+      ]
+    },
+    "yelahanka_protein_bar_page_2.json": {
+      "sha256": "c76d1e8933241e95f818b7c67a29efab245b69f21f42324d2e973f80361859e5",
+      "crawled_at": "2026-11-27T12:46:07.363000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/yelahanka_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:46:07.363000+00:00"
+      ]
+    },
+    "yelahanka_protein_bar_page_3.json": {
+      "sha256": "acff8e76e7f205afede7eb737e3f527788a2be6e4f19dced07da4cfca38cb998",
+      "crawled_at": "2026-11-27T12:46:07.849000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/yelahanka_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:46:07.849000+00:00"
+      ]
+    },
+    "yelahanka_protein_bar_page_4.json": {
+      "sha256": "934e8656ffd4b292b977f9c4b4b61bf336605a4a5c294b88c89074facd3a12f0",
+      "crawled_at": "2026-11-27T12:46:08.677000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/yelahanka_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:46:08.677000+00:00"
+      ]
+    },
+    "yelahanka_protein_bar_page_5.json": {
+      "sha256": "666be66ec9ba98760e8e36a898208181024f0c8511152bc90a5e733c04d98352",
+      "crawled_at": "2026-11-27T12:46:09.190000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/yelahanka_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:46:09.190000+00:00"
+      ]
+    },
+    "yelahanka_protein_bar_page_6.json": {
+      "sha256": "0275a1363f518a644210eebdf1339da1d27736465b9981085b88381279b7e5da",
+      "crawled_at": "2026-11-27T12:46:09.777000+00:00",
+      "status": "verified",
+      "timestamp_source": "har_startedDateTime",
+      "candidate_count": 1,
+      "distinct_timestamp_count": 1,
+      "sources": [
+        "recaptures/yelahanka_protein_bar.har"
+      ],
+      "candidate_timestamps": [
+        "2026-11-27T12:46:09.777000+00:00"
+      ]
+    }
+  }
+}

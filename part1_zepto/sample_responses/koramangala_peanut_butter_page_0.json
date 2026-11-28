@@ -1,0 +1,549 @@
+{
+  "pageProductCount": 27,
+  "totalProductCount": 200,
+  "currentPage": 0,
+  "hasReachedEnd": false,
+  "isProductGridEnabled": true,
+  "layout": [
+    {
+      "widgetId": "PRODUCT_GRID",
+      "widgetName": "SEARCHED_PRODUCTS_0",
+      "data": {
+        "resolver": {
+          "data": {
+            "items": [
+              {
+                "position": 0,
+                "productResponse": {
+                  "sellingPrice": 9500,
+                  "availableQuantity": 7,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Sundrop Honey Crunchy Peanut Butter | 23% Protein |Premium Roasted Peanuts|No Preservatives",
+                    "brand": "Sundrop"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 1,
+                "productResponse": {
+                  "sellingPrice": 28100,
+                  "availableQuantity": 4,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "MyFitness 26g High Protein Chocolate Peanut Butter Spread - Crunchy",
+                    "brand": "MyFitness"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 2,
+                "productResponse": {
+                  "sellingPrice": 4200,
+                  "availableQuantity": 4,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Sundrop Crunchy Peanut Butter Regular | Premium Peanuts",
+                    "brand": "Sundrop"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "widgetId": "PRODUCT_GRID",
+      "widgetName": "SEARCHED_PRODUCTS_3",
+      "data": {
+        "resolver": {
+          "data": {
+            "items": [
+              {
+                "position": 3,
+                "productResponse": {
+                  "sellingPrice": 10000,
+                  "availableQuantity": 4,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Disano Chocolate Peanut Butter Crunchy",
+                    "brand": "Disano"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 4,
+                "productResponse": {
+                  "sellingPrice": 14200,
+                  "availableQuantity": 5,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "MyFitness Chocolate Peanut Butter Crunchy Spread | High Protein",
+                    "brand": "MyFitness"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 5,
+                "productResponse": {
+                  "sellingPrice": 15500,
+                  "availableQuantity": 2,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Pintola All Natural Peanut Butter - Crunchy",
+                    "brand": "Pintola"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "widgetId": "PRODUCT_GRID",
+      "widgetName": "SEARCHED_PRODUCTS_6",
+      "data": {
+        "resolver": {
+          "data": {
+            "items": [
+              {
+                "position": 6,
+                "productResponse": {
+                  "sellingPrice": 16500,
+                  "availableQuantity": 7,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Pintola Dark Chocolate Creamy Peanut Butter",
+                    "brand": "Pintola"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 7,
+                "productResponse": {
+                  "sellingPrice": 10000,
+                  "availableQuantity": 7,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Disano Chocolate Peanut Butter Creamy",
+                    "brand": "Disano"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 8,
+                "productResponse": {
+                  "sellingPrice": 13800,
+                  "availableQuantity": 4,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Sundrop Peanut Butter | Crunchy | With 26% Protein |Premium Roasted Peanuts | No Preservatives",
+                    "brand": "Sundrop"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "widgetId": "PRODUCT_GRID",
+      "widgetName": "SEARCHED_PRODUCTS_9",
+      "data": {
+        "resolver": {
+          "data": {
+            "items": [
+              {
+                "position": 9,
+                "productResponse": {
+                  "sellingPrice": 16500,
+                  "availableQuantity": 5,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Pintola Dark Chocolate Crunchy Peanut Butter",
+                    "brand": "Pintola"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 10,
+                "productResponse": {
+                  "sellingPrice": 14200,
+                  "availableQuantity": 3,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "MyFitness Chocolate Peanut Butter Smooth Spread | High Protein",
+                    "brand": "MyFitness"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 11,
+                "productResponse": {
+                  "sellingPrice": 20000,
+                  "availableQuantity": 1,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Disano Peanut Butter - Crunchy, 26% Protein, No Trans Fat & Preservatives",
+                    "brand": "Disano"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "widgetId": "PRODUCT_GRID",
+      "widgetName": "SEARCHED_PRODUCTS_12",
+      "data": {
+        "resolver": {
+          "data": {
+            "items": [
+              {
+                "position": 12,
+                "productResponse": {
+                  "sellingPrice": 33900,
+                  "availableQuantity": 4,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Pintola High Protein Dark Chocolate Peanut Butter - Crunchy",
+                    "brand": "Pintola"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 13,
+                "productResponse": {
+                  "sellingPrice": 13500,
+                  "availableQuantity": 1,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "MyFitness Original Peanut Butter Smooth Spread | High Protein",
+                    "brand": "MyFitness"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 14,
+                "productResponse": {
+                  "sellingPrice": 10000,
+                  "availableQuantity": 5,
+                  "outOfStock": false,
+                  "storeId": "843e630a-7896-462d-b7cf-712140483ed3",
+                  "product": {
+                    "name": "Amul Peanut Butter Spread Crunchy",
+                    "brand": "Amul"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "widgetId": "PRODUCT_GRID",
+      "widgetName": "SEARCHED_PRODUCTS_15",
+      "data": {
+        "resolver": {
+          "data": {
+            "items": [
+              {
+                "position": 15,
+                "productResponse": {
+                  "sellingPrice": 16400,
+                  "availableQuantity": 4,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Dr. Oetker Fun Foods Crunchy Peanut Butter",
+                    "brand": "Dr. Oetker Fun Foods"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 16,
+                "productResponse": {
+                  "sellingPrice": 13500,
+                  "availableQuantity": 2,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Saffola Peanut Butter with Jaggery, Crunchy",
+                    "brand": "Saffola Foods"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 17,
+                "productResponse": {
+                  "sellingPrice": 27500,
+                  "availableQuantity": 4,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Disano Chocolate Peanut Butter Crunchy",
+                    "brand": "Disano"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "widgetId": "PRODUCT_GRID",
+      "widgetName": "SEARCHED_PRODUCTS_18",
+      "data": {
+        "resolver": {
+          "data": {
+            "items": [
+              {
+                "position": 18,
+                "productResponse": {
+                  "sellingPrice": 38900,
+                  "availableQuantity": 4,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Pintola All Natural Peanut Butter Crunchy",
+                    "brand": "Pintola"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 19,
+                "productResponse": {
+                  "sellingPrice": 9900,
+                  "availableQuantity": 1,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Disano Peanut Butter - Crunchy, 26% Protein, No Trans Fat & Preservatives",
+                    "brand": "Disano"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 20,
+                "productResponse": {
+                  "sellingPrice": 15500,
+                  "availableQuantity": 5,
+                  "outOfStock": false,
+                  "storeId": "843e630a-7896-462d-b7cf-712140483ed3",
+                  "product": {
+                    "name": "Pintola All Natural Peanut Butter Creamy | Unsweetened",
+                    "brand": "Pintola"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "widgetId": "PRODUCT_GRID",
+      "widgetName": "SEARCHED_PRODUCTS_21",
+      "data": {
+        "resolver": {
+          "data": {
+            "items": [
+              {
+                "position": 21,
+                "productResponse": {
+                  "sellingPrice": 27500,
+                  "availableQuantity": 2,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Sundrop Peanut Butter | Crunchy | With 26% Protein | Premium Roasted Peanuts | No Preservatives",
+                    "brand": "Sundrop"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 22,
+                "productResponse": {
+                  "sellingPrice": 15600,
+                  "availableQuantity": 1,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Pintola All Natural Peanut Butter, Extra Crunchy, Unsweetened, 30g Protein",
+                    "brand": "Pintola"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 23,
+                "productResponse": {
+                  "sellingPrice": 24900,
+                  "availableQuantity": 3,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "MyFitness All Natural Peanut Butter Crunchy Spread | No Sugar, High Protein",
+                    "brand": "MyFitness"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "widgetId": "PRODUCT_GRID",
+      "widgetName": "SEARCHED_PRODUCTS_24",
+      "data": {
+        "resolver": {
+          "data": {
+            "items": [
+              {
+                "position": 24,
+                "productResponse": {
+                  "sellingPrice": 11900,
+                  "availableQuantity": 2,
+                  "outOfStock": false,
+                  "storeId": "843e630a-7896-462d-b7cf-712140483ed3",
+                  "product": {
+                    "name": "Saffola Peanut Butter with Jaggery, Creamy",
+                    "brand": "Saffola Foods"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 25,
+                "productResponse": {
+                  "sellingPrice": 38900,
+                  "availableQuantity": 2,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "Pintola All Natural Peanut Butter Creamy",
+                    "brand": "Pintola"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              },
+              {
+                "position": 26,
+                "productResponse": {
+                  "sellingPrice": 26200,
+                  "availableQuantity": 2,
+                  "outOfStock": false,
+                  "storeId": "87743594-26c0-495e-a18c-3ef545edcc37",
+                  "product": {
+                    "name": "MyFitness Original Peanut Butter Crunchy Spread | High Protein",
+                    "brand": "MyFitness"
+                  },
+                  "meta": {
+                    "is_fly_wheel_ad": false
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

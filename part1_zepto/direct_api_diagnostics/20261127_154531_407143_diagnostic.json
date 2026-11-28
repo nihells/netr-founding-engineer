@@ -1,0 +1,10 @@
+{
+  "captured_at": "2026-11-27T15:45:31.407143+00:00",
+  "status_code": 202,
+  "content_type": "text/html; charset=UTF-8",
+  "waf_action": "challenge",
+  "server": "CloudFront",
+  "retry_after": null,
+  "response_bytes": 0,
+  "valid_product_response": false
+}

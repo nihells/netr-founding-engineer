@@ -1,0 +1,2689 @@
+[
+  {
+    "locality": "Koramangala 5th Block",
+    "keyword": "chips",
+    "captured_pages": [
+      0
+    ],
+    "raw_grid_products": 30,
+    "ranked_products": 30,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 30,
+    "reported_total": 200,
+    "missing_positions": [],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 30,
+    "reached_end": false,
+    "pagination_complete": false,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "End of search results not captured",
+      "Captured 30 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 0,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "koramangala_chips_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      }
+    ]
+  },
+  {
+    "locality": "Koramangala 5th Block",
+    "keyword": "cold coffee",
+    "captured_pages": [
+      0
+    ],
+    "raw_grid_products": 21,
+    "ranked_products": 21,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 21,
+    "reported_total": 200,
+    "missing_positions": [],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 21,
+    "reached_end": false,
+    "pagination_complete": false,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "End of search results not captured",
+      "Captured 21 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 0,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "koramangala_cold_coffee_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      }
+    ]
+  },
+  {
+    "locality": "Koramangala 5th Block",
+    "keyword": "dark chocolate",
+    "captured_pages": [
+      0
+    ],
+    "raw_grid_products": 30,
+    "ranked_products": 30,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 30,
+    "reported_total": 200,
+    "missing_positions": [],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 30,
+    "reached_end": false,
+    "pagination_complete": false,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "End of search results not captured",
+      "Captured 30 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 0,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "koramangala_dark_chocolate_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      }
+    ]
+  },
+  {
+    "locality": "Koramangala 5th Block",
+    "keyword": "energy drink",
+    "captured_pages": [
+      0
+    ],
+    "raw_grid_products": 24,
+    "ranked_products": 24,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 24,
+    "reported_total": 200,
+    "missing_positions": [],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 24,
+    "reached_end": false,
+    "pagination_complete": false,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "End of search results not captured",
+      "Captured 24 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 0,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "koramangala_energy_drink_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      }
+    ]
+  },
+  {
+    "locality": "Koramangala 5th Block",
+    "keyword": "greek yogurt",
+    "captured_pages": [
+      0
+    ],
+    "raw_grid_products": 27,
+    "ranked_products": 27,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 27,
+    "reported_total": 200,
+    "missing_positions": [],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 27,
+    "reached_end": false,
+    "pagination_complete": false,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "End of search results not captured",
+      "Captured 27 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 0,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "koramangala_greek_yogurt_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      }
+    ]
+  },
+  {
+    "locality": "Koramangala 5th Block",
+    "keyword": "ice cream",
+    "captured_pages": [
+      0
+    ],
+    "raw_grid_products": 30,
+    "ranked_products": 30,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 30,
+    "reported_total": 200,
+    "missing_positions": [],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 30,
+    "reached_end": false,
+    "pagination_complete": false,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "End of search results not captured",
+      "Captured 30 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 0,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "koramangala_ice_cream_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      }
+    ]
+  },
+  {
+    "locality": "Koramangala 5th Block",
+    "keyword": "muesli",
+    "captured_pages": [
+      0
+    ],
+    "raw_grid_products": 24,
+    "ranked_products": 24,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 24,
+    "reported_total": 200,
+    "missing_positions": [],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 24,
+    "reached_end": false,
+    "pagination_complete": false,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": true,
+    "complete": false,
+    "warnings": [
+      "End of search results not captured",
+      "Captured 24 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 1,
+    "ambiguous_timestamp_pages": 0,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "koramangala_muesli_page_0.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T09:59:17.443000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Koramangala 5th Block",
+    "keyword": "paneer",
+    "captured_pages": [
+      0
+    ],
+    "raw_grid_products": 27,
+    "ranked_products": 27,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 27,
+    "reported_total": 128,
+    "missing_positions": [],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 27,
+    "reached_end": false,
+    "pagination_complete": false,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": true,
+    "complete": false,
+    "warnings": [
+      "End of search results not captured",
+      "Captured 27 search rows against 128 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 1,
+    "ambiguous_timestamp_pages": 0,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "koramangala_paneer_page_0.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:01:15.561000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Koramangala 5th Block",
+    "keyword": "peanut butter",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 122,
+    "ranked_products": 122,
+    "oos_products": 15,
+    "excluded_recommendations": 0,
+    "products_captured": 137,
+    "reported_total": 200,
+    "missing_positions": [
+      28,
+      29,
+      30,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 15,
+    "unknown_sponsorship_count": 137,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 72 gaps",
+      "Captured 137 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "koramangala_peanut_butter_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "koramangala_peanut_butter_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T09:49:32.031000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "koramangala_peanut_butter_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T09:49:32.556000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "koramangala_peanut_butter_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T09:49:33.133000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "koramangala_peanut_butter_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T09:49:33.736000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "koramangala_peanut_butter_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T09:49:40.922000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "koramangala_peanut_butter_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T09:49:41.610000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Koramangala 5th Block",
+    "keyword": "protein bar",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 109,
+    "ranked_products": 108,
+    "oos_products": 12,
+    "excluded_recommendations": 1,
+    "products_captured": 120,
+    "reported_total": 200,
+    "missing_positions": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 12,
+    "unknown_sponsorship_count": 120,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 45 gaps",
+      "Captured 120 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 0,
+    "ambiguous_timestamp_pages": 0,
+    "missing_timestamp_pages": 7,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "koramangala_protein_bar_page_0.json",
+        "status": "not_found",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "koramangala_protein_bar_page_1.json",
+        "status": "not_found",
+        "crawled_at": null
+      },
+      {
+        "page": 2,
+        "file": "koramangala_protein_bar_page_2.json",
+        "status": "not_found",
+        "crawled_at": null
+      },
+      {
+        "page": 3,
+        "file": "koramangala_protein_bar_page_3.json",
+        "status": "not_found",
+        "crawled_at": null
+      },
+      {
+        "page": 4,
+        "file": "koramangala_protein_bar_page_4.json",
+        "status": "not_found",
+        "crawled_at": null
+      },
+      {
+        "page": 5,
+        "file": "koramangala_protein_bar_page_5.json",
+        "status": "not_found",
+        "crawled_at": null
+      },
+      {
+        "page": 6,
+        "file": "koramangala_protein_bar_page_6.json",
+        "status": "not_found",
+        "crawled_at": null
+      }
+    ]
+  },
+  {
+    "locality": "Whitefield ITPL Main Road",
+    "keyword": "chips",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 200,
+    "ranked_products": 200,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 200,
+    "reported_total": 200,
+    "missing_positions": [],
+    "duplicate_positions": [
+      1
+    ],
+    "duplicate_position_count": 1,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 200,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Duplicate API positions (1-based): [1]. Original product rows retained."
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "whitefield_chips_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "whitefield_chips_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:16:40.730000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "whitefield_chips_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:16:45.727000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "whitefield_chips_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:16:50.277000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "whitefield_chips_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:16:54.692000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "whitefield_chips_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:17:01.607000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "whitefield_chips_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:17:06.505000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Whitefield ITPL Main Road",
+    "keyword": "cold coffee",
+    "captured_pages": [
+      0
+    ],
+    "raw_grid_products": 30,
+    "ranked_products": 30,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 30,
+    "reported_total": 200,
+    "missing_positions": [],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 30,
+    "reached_end": false,
+    "pagination_complete": false,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "End of search results not captured",
+      "Captured 30 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 0,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "whitefield_cold_coffee_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      }
+    ]
+  },
+  {
+    "locality": "Whitefield ITPL Main Road",
+    "keyword": "dark chocolate",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 181,
+    "ranked_products": 181,
+    "oos_products": 15,
+    "excluded_recommendations": 0,
+    "products_captured": 196,
+    "reported_total": 200,
+    "missing_positions": [
+      118,
+      119,
+      120,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 15,
+    "unknown_sponsorship_count": 196,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 19 gaps",
+      "Captured 196 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "whitefield_dark_chocolate_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "whitefield_dark_chocolate_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:13:59.814000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "whitefield_dark_chocolate_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:14:03.206000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "whitefield_dark_chocolate_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:14:07.049000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "whitefield_dark_chocolate_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:14:10.033000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "whitefield_dark_chocolate_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:14:13.479000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "whitefield_dark_chocolate_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:14:16.633000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Whitefield ITPL Main Road",
+    "keyword": "energy drink",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 164,
+    "ranked_products": 164,
+    "oos_products": 16,
+    "excluded_recommendations": 0,
+    "products_captured": 180,
+    "reported_total": 200,
+    "missing_positions": [
+      58,
+      59,
+      60,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 16,
+    "unknown_sponsorship_count": 180,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 19 gaps",
+      "Captured 180 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 0,
+    "ambiguous_timestamp_pages": 7,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "whitefield_energy_drink_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "whitefield_energy_drink_page_1.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 2,
+        "file": "whitefield_energy_drink_page_2.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 3,
+        "file": "whitefield_energy_drink_page_3.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 4,
+        "file": "whitefield_energy_drink_page_4.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 5,
+        "file": "whitefield_energy_drink_page_5.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 6,
+        "file": "whitefield_energy_drink_page_6.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      }
+    ]
+  },
+  {
+    "locality": "Whitefield ITPL Main Road",
+    "keyword": "greek yogurt",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 96,
+    "ranked_products": 90,
+    "oos_products": 15,
+    "excluded_recommendations": 6,
+    "products_captured": 105,
+    "reported_total": 200,
+    "missing_positions": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 15,
+    "unknown_sponsorship_count": 105,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 93 gaps",
+      "Captured 105 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "whitefield_greek_yogurt_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "whitefield_greek_yogurt_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:48:26.575000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "whitefield_greek_yogurt_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:48:26.950000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "whitefield_greek_yogurt_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:48:27.569000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "whitefield_greek_yogurt_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:48:28.153000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "whitefield_greek_yogurt_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:48:29.009000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "whitefield_greek_yogurt_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:48:29.619000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Whitefield ITPL Main Road",
+    "keyword": "ice cream",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 200,
+    "ranked_products": 200,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 200,
+    "reported_total": 200,
+    "missing_positions": [],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 200,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": true,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "whitefield_ice_cream_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "whitefield_ice_cream_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:15:51.078000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "whitefield_ice_cream_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:15:55.316000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "whitefield_ice_cream_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:15:58.891000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "whitefield_ice_cream_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:16:02.931000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "whitefield_ice_cream_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:16:05.173000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "whitefield_ice_cream_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:16:09.064000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Whitefield ITPL Main Road",
+    "keyword": "muesli",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 187,
+    "ranked_products": 181,
+    "oos_products": 8,
+    "excluded_recommendations": 6,
+    "products_captured": 189,
+    "reported_total": 200,
+    "missing_positions": [
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      148,
+      149,
+      150,
+      178,
+      179,
+      180
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 8,
+    "unknown_sponsorship_count": 189,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 17 gaps",
+      "Captured 189 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "whitefield_muesli_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "whitefield_muesli_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:15:01.385000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "whitefield_muesli_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:15:04.428000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "whitefield_muesli_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:15:08.683000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "whitefield_muesli_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:15:12.092000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "whitefield_muesli_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:15:15.192000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "whitefield_muesli_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:15:18.288000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Whitefield ITPL Main Road",
+    "keyword": "paneer",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "raw_grid_products": 100,
+    "ranked_products": 94,
+    "oos_products": 1,
+    "excluded_recommendations": 6,
+    "products_captured": 95,
+    "reported_total": 128,
+    "missing_positions": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 1,
+    "unknown_sponsorship_count": 95,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": true,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 29 gaps",
+      "Captured 95 search rows against 128 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 5,
+    "ambiguous_timestamp_pages": 0,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "whitefield_paneer_page_0.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:17:29.117000+00:00"
+      },
+      {
+        "page": 1,
+        "file": "whitefield_paneer_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:17:32.517000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "whitefield_paneer_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:17:36.078000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "whitefield_paneer_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:17:38.452000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "whitefield_paneer_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T10:17:44.044000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Whitefield ITPL Main Road",
+    "keyword": "peanut butter",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 173,
+    "ranked_products": 173,
+    "oos_products": 13,
+    "excluded_recommendations": 0,
+    "products_captured": 186,
+    "reported_total": 200,
+    "missing_positions": [
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      178,
+      179,
+      180
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 13,
+    "unknown_sponsorship_count": 186,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": true,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 26 gaps",
+      "Captured 186 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 7,
+    "ambiguous_timestamp_pages": 0,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "whitefield_peanut_butter_page_0.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:48:46.872000+00:00"
+      },
+      {
+        "page": 1,
+        "file": "whitefield_peanut_butter_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:48:52.053000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "whitefield_peanut_butter_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:48:52.535000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "whitefield_peanut_butter_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:48:53.026000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "whitefield_peanut_butter_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:48:54.310000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "whitefield_peanut_butter_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:48:54.971000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "whitefield_peanut_butter_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:48:55.777000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Whitefield ITPL Main Road",
+    "keyword": "protein bar",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 169,
+    "ranked_products": 169,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 169,
+    "reported_total": 200,
+    "missing_positions": [
+      148,
+      149,
+      150,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180
+    ],
+    "duplicate_positions": [
+      1
+    ],
+    "duplicate_position_count": 1,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 169,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Duplicate API positions (1-based): [1]. Original product rows retained.",
+      "Non-contiguous product positions: 24 gaps",
+      "Captured 169 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "whitefield_protein_bar_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "whitefield_protein_bar_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:47:46.575000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "whitefield_protein_bar_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:47:47.142000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "whitefield_protein_bar_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:47:47.814000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "whitefield_protein_bar_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:47:54.718000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "whitefield_protein_bar_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:47:55.240000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "whitefield_protein_bar_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:47:55.669000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Yelahanka New Town",
+    "keyword": "chips",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 200,
+    "ranked_products": 200,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 200,
+    "reported_total": 200,
+    "missing_positions": [],
+    "duplicate_positions": [
+      1
+    ],
+    "duplicate_position_count": 1,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 200,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Duplicate API positions (1-based): [1]. Original product rows retained."
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "yelahanka_chips_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "yelahanka_chips_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:39:40.926000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "yelahanka_chips_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:39:41.627000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "yelahanka_chips_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:39:43.041000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "yelahanka_chips_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:39:43.615000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "yelahanka_chips_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:39:44.175000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "yelahanka_chips_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:39:44.772000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Yelahanka New Town",
+    "keyword": "cold coffee",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 155,
+    "ranked_products": 155,
+    "oos_products": 15,
+    "excluded_recommendations": 0,
+    "products_captured": 170,
+    "reported_total": 200,
+    "missing_positions": [
+      28,
+      29,
+      30,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      178,
+      179,
+      180
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 15,
+    "unknown_sponsorship_count": 170,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 36 gaps",
+      "Captured 170 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "yelahanka_cold_coffee_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "yelahanka_cold_coffee_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:36:41.644000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "yelahanka_cold_coffee_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:36:42.030000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "yelahanka_cold_coffee_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:36:42.396000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "yelahanka_cold_coffee_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:36:42.848000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "yelahanka_cold_coffee_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:36:43.266000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "yelahanka_cold_coffee_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:36:43.762000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Yelahanka New Town",
+    "keyword": "dark chocolate",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 180,
+    "ranked_products": 180,
+    "oos_products": 15,
+    "excluded_recommendations": 0,
+    "products_captured": 195,
+    "reported_total": 200,
+    "missing_positions": [
+      118,
+      119,
+      120,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 15,
+    "unknown_sponsorship_count": 195,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 19 gaps",
+      "Captured 195 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "yelahanka_dark_chocolate_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "yelahanka_dark_chocolate_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:37:43.126000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "yelahanka_dark_chocolate_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:37:43.568000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "yelahanka_dark_chocolate_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:37:43.993000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "yelahanka_dark_chocolate_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:37:44.565000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "yelahanka_dark_chocolate_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:37:44.969000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "yelahanka_dark_chocolate_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:37:45.431000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Yelahanka New Town",
+    "keyword": "energy drink",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 159,
+    "ranked_products": 159,
+    "oos_products": 17,
+    "excluded_recommendations": 0,
+    "products_captured": 176,
+    "reported_total": 200,
+    "missing_positions": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 17,
+    "unknown_sponsorship_count": 176,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 24 gaps",
+      "Captured 176 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "yelahanka_energy_drink_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "yelahanka_energy_drink_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:37:13.406000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "yelahanka_energy_drink_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:37:13.960000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "yelahanka_energy_drink_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:37:14.631000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "yelahanka_energy_drink_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:37:15.324000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "yelahanka_energy_drink_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:37:16.075000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "yelahanka_energy_drink_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:37:16.730000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Yelahanka New Town",
+    "keyword": "greek yogurt",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 116,
+    "ranked_products": 110,
+    "oos_products": 15,
+    "excluded_recommendations": 6,
+    "products_captured": 125,
+    "reported_total": 200,
+    "missing_positions": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 15,
+    "unknown_sponsorship_count": 125,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 75 gaps",
+      "Captured 125 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "yelahanka_greek_yogurt_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "yelahanka_greek_yogurt_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:35:42.409000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "yelahanka_greek_yogurt_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:35:44.977000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "yelahanka_greek_yogurt_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:35:47.582000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "yelahanka_greek_yogurt_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:35:49.395000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "yelahanka_greek_yogurt_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:35:51.856000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "yelahanka_greek_yogurt_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:35:55.668000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Yelahanka New Town",
+    "keyword": "ice cream",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 200,
+    "ranked_products": 200,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 200,
+    "reported_total": 200,
+    "missing_positions": [],
+    "duplicate_positions": [
+      1
+    ],
+    "duplicate_position_count": 1,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 200,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Duplicate API positions (1-based): [1]. Original product rows retained."
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "yelahanka_ice_cream_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "yelahanka_ice_cream_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:38:51.628000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "yelahanka_ice_cream_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:38:52.108000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "yelahanka_ice_cream_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:38:52.674000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "yelahanka_ice_cream_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:38:53.031000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "yelahanka_ice_cream_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:38:53.652000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "yelahanka_ice_cream_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:38:54.278000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Yelahanka New Town",
+    "keyword": "muesli",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 181,
+    "ranked_products": 175,
+    "oos_products": 9,
+    "excluded_recommendations": 6,
+    "products_captured": 184,
+    "reported_total": 200,
+    "missing_positions": [
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      148,
+      149,
+      150,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 9,
+    "unknown_sponsorship_count": 184,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 22 gaps",
+      "Captured 184 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "yelahanka_muesli_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "yelahanka_muesli_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:38:19.278000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "yelahanka_muesli_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:38:19.825000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "yelahanka_muesli_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:38:20.351000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "yelahanka_muesli_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:38:25.230000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "yelahanka_muesli_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:38:25.770000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "yelahanka_muesli_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:38:26.195000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Yelahanka New Town",
+    "keyword": "paneer",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "raw_grid_products": 87,
+    "ranked_products": 87,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 87,
+    "reported_total": 128,
+    "missing_positions": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 87,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 35 gaps",
+      "Captured 87 search rows against 128 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 4,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "yelahanka_paneer_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "yelahanka_paneer_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:40:12.881000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "yelahanka_paneer_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:40:13.346000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "yelahanka_paneer_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:40:14.121000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "yelahanka_paneer_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:40:15.054000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Yelahanka New Town",
+    "keyword": "peanut butter",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 174,
+    "ranked_products": 174,
+    "oos_products": 11,
+    "excluded_recommendations": 0,
+    "products_captured": 185,
+    "reported_total": 200,
+    "missing_positions": [
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      148,
+      149,
+      150,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180
+    ],
+    "duplicate_positions": [],
+    "duplicate_position_count": 0,
+    "unknown_rank_count": 11,
+    "unknown_sponsorship_count": 185,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Non-contiguous product positions: 19 gaps",
+      "Captured 185 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "yelahanka_peanut_butter_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "yelahanka_peanut_butter_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:34:33.727000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "yelahanka_peanut_butter_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:34:36.326000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "yelahanka_peanut_butter_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:34:39.148000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "yelahanka_peanut_butter_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:34:41.354000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "yelahanka_peanut_butter_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:34:45.075000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "yelahanka_peanut_butter_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:34:48.969000+00:00"
+      }
+    ]
+  },
+  {
+    "locality": "Yelahanka New Town",
+    "keyword": "protein bar",
+    "captured_pages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "raw_grid_products": 167,
+    "ranked_products": 167,
+    "oos_products": 0,
+    "excluded_recommendations": 0,
+    "products_captured": 167,
+    "reported_total": 200,
+    "missing_positions": [
+      145,
+      146,
+      147,
+      148,
+      149,
+      150
+    ],
+    "duplicate_positions": [
+      1
+    ],
+    "duplicate_position_count": 1,
+    "unknown_rank_count": 0,
+    "unknown_sponsorship_count": 167,
+    "reached_end": true,
+    "pagination_complete": true,
+    "structural_complete": false,
+    "sponsorship_complete": false,
+    "timestamp_complete": false,
+    "complete": false,
+    "warnings": [
+      "Duplicate API positions (1-based): [1]. Original product rows retained.",
+      "Non-contiguous product positions: 6 gaps",
+      "Captured 167 search rows against 200 reported products"
+    ],
+    "collection_method": "browser_captured_api_response",
+    "timestamp_source": "har_startedDateTime_when_verified",
+    "verified_timestamp_pages": 6,
+    "ambiguous_timestamp_pages": 1,
+    "missing_timestamp_pages": 0,
+    "timestamp_page_details": [
+      {
+        "page": 0,
+        "file": "yelahanka_protein_bar_page_0.json",
+        "status": "ambiguous",
+        "crawled_at": null
+      },
+      {
+        "page": 1,
+        "file": "yelahanka_protein_bar_page_1.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:46:06.855000+00:00"
+      },
+      {
+        "page": 2,
+        "file": "yelahanka_protein_bar_page_2.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:46:07.363000+00:00"
+      },
+      {
+        "page": 3,
+        "file": "yelahanka_protein_bar_page_3.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:46:07.849000+00:00"
+      },
+      {
+        "page": 4,
+        "file": "yelahanka_protein_bar_page_4.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:46:08.677000+00:00"
+      },
+      {
+        "page": 5,
+        "file": "yelahanka_protein_bar_page_5.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:46:09.190000+00:00"
+      },
+      {
+        "page": 6,
+        "file": "yelahanka_protein_bar_page_6.json",
+        "status": "verified",
+        "crawled_at": "2026-11-27T12:46:09.777000+00:00"
+      }
+    ]
+  }
+]
